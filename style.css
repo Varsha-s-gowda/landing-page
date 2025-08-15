@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.nav {
+    background-color: palevioletred;
+    height: 100px;
+    display: flex;
+    
+}
+.items {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.list {
+    margin-left: 120px;
+}
+.logo {
+    margin-left: 120px;
+}
+.body {
+    display: flex;
+    padding-left: 25vh;
+    padding-top: 15vh;
+}
+.text {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 5vh;
+   }
+.pic {
+    background-image: url(Objet.png);
+    height: 60vh;
+    width: 60vh;
+    background-size: cover;
+    position: relative;
+    bottom: 8vh;
+    right: 10vh;
+}
+.footer {
+    background-color: palevioletred;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    padding-top: 4vh;
+}
+.button {
+    padding-left: 2vh;
+}
+.insta {
+    background-color:white;
+    height: 3vh;
+    width: 3vh;
+    background-image: url(insta\ logo.png);
+    background-size: cover;
+    border: none;
+    margin-left: 2vh;
+}
+.whatsapp {
+    background-color: black;
+    height: 3vh;
+    width: 3vh;
+    background-image: url(whatsapp\ logo.png);
+    background-size: cover;
+    border: none;
+}
+.fb {
+    background-color: black;
+    height: 3vh;
+    width: 3vh;
+    background-image: url(fb\ logo.png);
+    background-size: cover;
+    border: none;
+}
